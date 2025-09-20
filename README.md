@@ -2,25 +2,6 @@
 
 A modern weather application built with React that provides current weather conditions for any city worldwide.
 
-## Live Demo
-
-[Link to live demo] <!-- TODO: Add link to the deployed application -->
-
-## Screenshot
-
-![Weather Now App Screenshot](public/weather-preview.png)
-
-## Features
-
-- **Real-time Weather Data**: Get current weather conditions including temperature, humidity, and wind speed
-- **Global City Search**: Search for weather in any city around the world
-- **Modern Dark Theme**: Beautiful dark UI with smooth animations and gradients
-- **Responsive Design**: Works perfectly on desktop and mobile devices
-- **Weather Icons**: Visual weather indicators with emoji icons
-- **Error Handling**: Comprehensive error messages for invalid cities or network issues
-- **Loading States**: Smooth loading animations while fetching data
-- **Keyboard Support**: Press Enter to search for weather
-
 ## Technology Stack
 
 - React 18
